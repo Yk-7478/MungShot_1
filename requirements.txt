@@ -1,0 +1,5 @@
+playwright
+openai
+google-generativeai
+fastapi
+uvicorn
